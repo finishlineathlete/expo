@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "finishlineathlete-app",
+    "slug": "finishlineathlete-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "SUPABASE_URL": "https://zsdbzhvzvvcrlzuerumk.supabase.co",
+      "SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InpzZGJ6aHZ6dnZjcmx6dWVydW1rIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTE4NjUwOTQsImV4cCI6MjA2NzQ0MTA5NH0.DG1iYmBC24jQmQljn3LpBpeuyzIOqBgwfU8Vncp1OP0"
+    }
+  }
+}
